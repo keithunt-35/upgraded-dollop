@@ -1,16 +1,16 @@
-# 🌾 ShambaOS - The Farmer's Operating System
+# 🌾 DIAMOND - The Farmer's Operating System
 
-**Grow Smarter. Track Everything. Farm Profitably.**
+**Your Farm, Your Data, Your Success.**
 
 [![Live Demo](https://img.shields.io/badge/Live-Notion-D24D24?logo=notion)](https://kindly-cheddar-d4d.notion.site/DIAMOND-Farm-Command-Centre-432f385d757c8100bef0e3978c3d6150)
 
-ShambaOS is a comprehensive farm management and agricultural profitability tracking system designed specifically for smallholder farmers in Uganda. Built entirely in Notion, it transforms scattered agricultural records into an organized farm management intelligence system.
+DIAMOND is a comprehensive farm management and agricultural profitability tracking system designed specifically for smallholder farmers in Uganda. Built entirely in Notion, it transforms scattered agricultural records into an organized farm management intelligence system.
 
 ---
 
 ## 🚀 Live Demo
 
-👉 **[Access the Live ShambaOS Dashboard](https://kindly-cheddar-d4d.notion.site/DIAMOND-Farm-Command-Centre-432f385d757c8100bef0e3978c3d6150)**
+👉 **[Access the Live DIAMOND Dashboard](https://kindly-cheddar-d4d.notion.site/DIAMOND-Farm-Command-Centre-432f385d757c8100bef0e3978c3d6150)**
 
 The live demo features:
 - 📊 Farm Command Centre dashboard
@@ -22,9 +22,9 @@ The live demo features:
 
 ---
 
-## 🎯 What is ShambaOS?
+## 🎯 What is DIAMOND?
 
-ShambaOS helps farmers answer critical business questions:
+DIAMOND helps farmers answer critical business questions:
 
 1. **What crops am I growing?** → Track all crops across multiple plots
 2. **Where am I growing them?** → Manage multiple agricultural plots
@@ -78,7 +78,7 @@ ShambaOS helps farmers answer critical business questions:
 
 ## 🏗️ Architecture
 
-ShambaOS is built entirely in Notion using native features:
+DIAMOND is built entirely in Notion using native features:
 
 | Feature | Used For |
 |---------|----------|
@@ -94,7 +94,7 @@ ShambaOS is built entirely in Notion using native features:
 
 ---
 
-## 📋 How to Use ShambaOS
+## 📋 How to Use DIAMOND
 
 ### **For First-Time Users**
 
@@ -180,7 +180,7 @@ The live demo includes **John's Farm** demonstration:
 
 ## 📱 Mobile-Friendly
 
-ShambaOS works perfectly on mobile devices:
+DIAMOND works perfectly on mobile devices:
 - Simple, clean interface
 - Easy-to-read data tables
 - Quick data entry forms
@@ -244,7 +244,7 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 ## 📞 Support
 
-If you have questions or need help implementing ShambaOS:
+If you have questions or need help implementing DIAMOND:
 
 1. Check the [NOTION_SETUP_GUIDE.md](NOTION_SETUP_GUIDE.md) for detailed setup instructions
 2. Review the [CHECKLIST.md](CHECKLIST.md) for implementation help
@@ -261,7 +261,7 @@ If you have questions or need help implementing ShambaOS:
 
 ---
 
-**ShambaOS: Grow Smarter. Track Everything. Farm Profitably.** 🌾
+**DIAMOND: Your Farm, Your Data, Your Success.** 🌾
 
 ---
 

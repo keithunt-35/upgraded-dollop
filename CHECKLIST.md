@@ -1,7 +1,7 @@
-# ShambaOS Implementation Checklist
+# DIAMOND Implementation Checklist
 
 ## Phase 1: Workspace Foundation (20 min)
-- [ ] Create Notion workspace called "ShambaOS"
+- [ ] Create Notion workspace called "DIAMOND"
 - [ ] Create 7 pages: Farm Command Centre, Plot Management, Crop Cycles, Farm Activities, Farm Expenses, Harvest & Sales, Farming Records & History
 - [ ] Set up Plot Management database with all properties
 - [ ] Create 3 views: All Plots, Active Plots, Available Plots

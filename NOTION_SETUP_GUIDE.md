@@ -1,10 +1,10 @@
-# ShambaOS - Notion Setup Guide
+# DIAMOND - Notion Setup Guide
 
 A comprehensive farm management and agricultural profitability tracking system for smallholder farmers in Uganda.
 
 ## 📋 Quick Start
 
-1. Create a new Notion workspace called **"ShambaOS"**
+1. Create a new Notion workspace called **"DIAMOND"**
 2. Follow the step-by-step instructions below to build each database
 3. Set up relations between databases
 4. Add formulas and rollups
@@ -12,7 +12,7 @@ A comprehensive farm management and agricultural profitability tracking system f
 
 ## 🗂️ Workspace Structure
 
-Create these pages under your ShambaOS workspace:
+Create these pages under your DIAMOND workspace:
 
 - `Farm Command Centre` - Main dashboard
 - `Plot Management` - Track your agricultural plots
@@ -334,4 +334,4 @@ if(prop("Record Type") == "Sale", prop("Quantity (kg)") * prop("Unit Price (UGX/
 
 ---
 
-**ShambaOS: Grow Smarter. Track Everything. Farm Profitably.**
+**DIAMOND: Grow Smarter. Track Everything. Farm Profitably.**
