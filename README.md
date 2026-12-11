@@ -1,6 +1,6 @@
 # 🌾 DIAMOND - The Farmer's Operating System
 
-**Your Farm, Your Data, Your Success.**
+**Track the seeds of Gold. Grow smarter, harvest wealth.**
 
 [![Live Demo](https://img.shields.io/badge/Live-Notion-D24D24?logo=notion)](https://kindly-cheddar-d4d.notion.site/DIAMOND-Farm-Command-Centre-432f385d757c8100bef0e3978c3d6150)
 
@@ -261,7 +261,7 @@ If you have questions or need help implementing DIAMOND:
 
 ---
 
-**DIAMOND: Your Farm, Your Data, Your Success.** 🌾
+**DIAMOND: Track the seeds of Gold. Grow smarter, harvest wealth.** 🌾
 
 ---
 
